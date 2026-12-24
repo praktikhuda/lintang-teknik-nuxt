@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+    themes: light --default, night --prefersdark;
+}
+
+@custom-variant dark (&:where([data-theme=night], [data-theme=night] *));
+
+@font-face {
+    font-family: "GoogleSans";
+    src: url("@/assets/font/GoogleSans.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    /* Daftarkan ke tema Tailwind v4 */
+    --font-custom: "GoogleSans", sans-serif;
+}
+
+/* Explicit Override DaisyUI 5 Color Variables agar menang mutlak */
+:root,
+[data-theme="light"] {
+    --color-primary: #c2410c !important;
+    --color-primary-content: #ffffff !important;
+    --color-secondary: #0f172a !important;
+    --color-secondary-content: #ffffff !important;
+    --color-accent: #ea580c !important;
+    --color-accent-content: #ffffff !important;
+    --color-neutral: #0f172a !important;
+    --color-neutral-content: #ffffff !important;
+    --color-base-100: #ffffff !important;
+    --color-base-200: #f8fafc !important;
+    --color-base-300: #e2e8f0 !important;
+    --color-base-content: #0f172a !important;
+}
+
+[data-theme="night"] {
+    --color-primary: #fb923c !important;
+    --color-primary-content: #0f172a !important;
+    --color-secondary: #f8fafc !important;
+    --color-secondary-content: #0f172a !important;
+    --color-accent: #fb923c !important;
+    --color-accent-content: #0f172a !important;
+    --color-neutral: #090e17 !important;
+    --color-neutral-content: #f8fafc !important;
+    --color-base-100: #0f172a !important;
+    --color-base-200: #090e17 !important;
+    --color-base-300: #1e293b !important;
+    --color-base-content: #f8fafc !important;
+}
+
+/* Utilities Khusus Brand Lintang Teknik (WCAG AA Compliant) */
+.text-brand-orange {
+    color: #c2410c !important;
+}
+.dark .text-brand-orange,
+[data-theme="night"] .text-brand-orange,
+footer .text-brand-orange {
+    color: #fb923c !important;
+}
+.bg-brand-orange {
+    background-color: #c2410c !important;
+    color: #ffffff !important;
+}
+.border-brand-orange {
+    border-color: #c2410c !important;
+}
+.dark .border-brand-orange,
+[data-theme="night"] .border-brand-orange,
+footer .border-brand-orange {
+    border-color: #fb923c !important;
+}
+
+html,
+body {
+    font-family: var(--font-custom);
+}

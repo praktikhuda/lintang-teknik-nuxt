@@ -1,0 +1,28 @@
+[
+  {
+    "nama": "AC Panasonic 3/4 PK",
+    "harga": 1550000,
+    "kategori": "AC Bekas",
+    "kondisi": "Bekas Siap Pakai",
+    "garansi": "1 Bulan Garansi Unit",
+    "deskripsi": "Unit AC Panasonic 3/4 PK freon R32 dingin optimal, kompresor sehat, dan bergaransi resmi.",
+    "spesifikasi": [
+      "Kapasitas 3/4 PK",
+      "Refrigerant R32 ramah lingkungan",
+      "Jaminan garansi unit"
+    ],
+    "id": "ac-panasonic-3-4-pk",
+    "slug": "ac-panasonic-3-4-pk",
+    "status": "tersedia",
+    "waMessage": "Halo Lintang Teknik, saya tertarik dengan unit AC Panasonic 3/4 PK (Rp 1,550,000). Apakah unit masih tersedia?",
+    "images": [
+      "https://s3-api.praktik.web.id/clip/18-10-2026/IMG-20261029-WA0010.jpg",
+      "https://s3-api.praktik.web.id/clip/18-10-2026/IMG-20261029-WA0011.jpg",
+      "https://s3-api.praktik.web.id/clip/18-10-2026/IMG-20261029-WA0012.jpg",
+      "https://s3-api.praktik.web.id/clip/18-10-2026/IMG-20261029-WA0013.jpg",
+      "https://s3-api.praktik.web.id/clip/18-10-2026/IMG-20261029-WA0014.jpg"
+    ],
+    "createdAt": "2026-10-29T22:42:09.715495",
+    "updatedAt": "2026-10-29T22:42:09.715495"
+  }
+]
