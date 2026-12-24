@@ -4,6 +4,7 @@
 dist/
 konsep/
 dist
+public
 
 # Dependencies
 node_modules/
